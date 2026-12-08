@@ -2,15 +2,15 @@
 
 ###
 
-<p align="center">
+<img align="right" height="200" src="https://media1.tenor.com/m/qMcB37_W5eYAAAAd/limusa-cat-playing-chess.gif"  />
+
+###
+
+<p align="left">
   <a href="https://x3l1m.github.io" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-Visit%20My%20Website-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white"/>
   </a>
 </p>
-
-###
-
-<img align="right" height="200" src="https://media1.tenor.com/m/qMcB37_W5eYAAAAd/limusa-cat-playing-chess.gif"  />
 
 ###
 
